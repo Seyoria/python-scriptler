@@ -1,15 +1,15 @@
 from pathlib import Path
 import shutil
-
 klasor = Path.home() / "Downloads"
 kategoriler = {
-    "Resimler": [".jpg", ".jpeg", ".png", ".gif", ".webp"],
+    "Resimler": [".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg", ".jfif"],
     "Belgeler": [".pdf", ".docx", ".txt", ".xlsx"],
     "Videolar": [".mp4", ".mkv", ".mov"],
     "Muzik": [".mp3", ".wav"],
     "Arsivler": [".zip", ".rar", ".7z"],
+    "Programlar": [".exe", ".msi"],
+    "Kodlar": [".html", ".lua", ".luau"],
 }
-
 for dosya in klasor.iterdir():
     if dosya.is_file():
         for ad, uzantilar in kategoriler.items():
