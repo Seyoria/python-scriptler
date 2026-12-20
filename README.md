@@ -18,10 +18,6 @@ Günlük hayatı kolaylaştıran küçük Python scriptleri. [Seyoria](https://w
 python duzenle.py
 ```
 
-## Fikrin mi var?
-
-Hangi scripti yapmamı istediğini [Fikirler](https://github.com/Seyoria/Fikirler/discussions) sayfasına yaz. En çok ilgi görenleri videoda yapıyorum.
-
 ## Lisans
 
 MIT
